@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            
+            .dropdown{
+                position: relative;
+            }
+            .dropdownmenu{
+                position: absolute;
+                top: 120%;
+                left: 0;
+
+                background-color: #333;
+                list-style: none;
+                min-width: 160px;
+                padding: 10px 0;
+
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(10px);
+                transition: all 0.3s ease;
+            }
+            .dropdownmenu li{
+                padding: 10px 20px;
+            }
+            .dropdownmenu a{
+                color: white;
+                display: block;
+            }
+            .dropdownmenu li:hover{
+                background-color: #444;
+            }
+            .dropdown:hover .dropdownmenu{
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+                top: 100%
+            }
+            .navbar{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background-color: #222;
+                padding: 15px 30px;
+            }
+            .logo{
+                color: white;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            .navmenu{
+                list-style: none;
+                display: flex;
+                gap: 20px;
+            }
+            .navmenu a{
+                text-decoration: none;
+                color: white;
+                font-size: 16px;
+                transition: 0.3s;
+            }
+            .navmenu a:hover{
+                color: #00bcd4;
+            }
+            body{
+                font-family: Arial;
+                margin: 0;
+            }
+        </style>
+
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="logo">
+                MyWebsite
+            </div>
+            <ul class="navmenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li class="dropdown">
+                    <a href="#service">Services ▾</a>
+                    <ul class="dropdownmenu">
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Development</a></li>
+                        <li><a href="#">SEO</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>
